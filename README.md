@@ -2,7 +2,7 @@
 
 Final project for DATASCI 266 at UC Berkeley, by Alvaro Laham.
 
-This repository contains two files. The file `paper.pdf` is the paper. The notebook `Full_Qwen3.5_0.8B.ipynb` runs every experiment of the study and prints every result in the paper.
+This repository contains two files. The file `alvaro-laham-266-final-project.pdf` is the paper. The notebook `Full_Qwen3.5_0.8B.ipynb` runs every experiment of the study and prints every result in the paper.
 
 The study teaches right from wrong to the Qwen3.5 0.8B base model using the Commonsense, Justice, and Deontology subsets of the ETHICS dataset. Right from wrong is taught using two methods, LoRA and in-context learning (ICL). As a control, the study also runs both methods with the ETHICS labels shuffled.
 
